@@ -47,10 +47,6 @@ const UserSchema: Schema<User> = new Schema({
   password: {
     type: String,
     required: [true, "password is required"],
-    match: [
-      /^(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*])[A-Za-z\d!@#$%^&*]{8,}$/,
-      "Use at least one uppercase, one number, one special char",
-    ],
   },
   verifyCode: {
     type: String,
